@@ -35,6 +35,7 @@ Server-side MLOps is well covered elsewhere. This list is about what happens aft
 - [Eclipse hawkBit](https://github.com/eclipse-hawkbit/hawkbit) - Back-end framework for rolling out software updates to constrained edge devices.
 - [Mender](https://github.com/mendersoftware/mender) - Over-the-air software updater for embedded Linux, with an open-source server.
 - [RAUC](https://github.com/rauc/rauc) - Safe and secure A/B software updates for embedded Linux.
+- [ReMynd](https://remyndai.com) - Desktop app that gives your computer local photographic memory for you and your AI agents. Works with Claude Code, Codex, or any MCP agent on the free plan; local transcription and zero-retention cloud AI endpoints.
 - [SWUpdate](https://github.com/sbabic/swupdate) - Software update framework for embedded systems.
 
 ## On-device runtimes
